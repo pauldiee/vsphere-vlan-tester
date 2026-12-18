@@ -332,6 +332,10 @@ All three test scripts produce the same dark-themed interactive HTML report:
 | v1.2 | 2026-03-16 | Added import saved config (.txt) button |
 | v1.3 | 2026-03-16 | Added Load from vCenter VMs (vmdata.json) with selection modal |
 
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Paul van Dieen.
+
 ---
 
 *More tools and guides at [www.hollebollevsan.nl](https://www.hollebollevsan.nl)*
